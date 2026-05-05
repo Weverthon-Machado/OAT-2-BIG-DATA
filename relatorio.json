@@ -1,0 +1,30 @@
+{
+  "gerado_em": "04/05/2026 20:54",
+  "cotacao_usd": {
+    "valor": 4.9847,
+    "variacao": 0.0282
+  },
+  "filial": "Quadra SBN Quadra 2, Asa Norte, Brasília-DF",
+  "top_livros": [
+    {
+      "titulo": "Starving Hearts (Triangular Trade Trilogy, #1)",
+      "preco_gbp": 13.99
+    },
+    {
+      "titulo": "Set Me Free",
+      "preco_gbp": 17.46
+    },
+    {
+      "titulo": "The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",
+      "preco_gbp": 17.93
+    },
+    {
+      "titulo": "Shakespeare's Sonnets",
+      "preco_gbp": 20.66
+    },
+    {
+      "titulo": "The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics",
+      "preco_gbp": 22.6
+    }
+  ]
+}
